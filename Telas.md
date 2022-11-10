@@ -23,4 +23,5 @@
 ### Editar um empréstimo
 ![borrow_edit](https://user-images.githubusercontent.com/1781519/201110264-5a6f7cc7-a90e-4d77-a59a-ae30ca31d68a.png)
 
-
+## Relatório de empréstimos
+![report](https://user-images.githubusercontent.com/1781519/201111302-1f263404-4164-4551-b237-b7b22e98c6aa.png)
